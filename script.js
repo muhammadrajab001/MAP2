@@ -28,8 +28,8 @@ const locations = [
     {
         name: "Раёсати Байналмилалӣ",
         category: "raesat",
-        region: "Душанбе",
-        address: "Шаҳри Душанбе",
+        region: "Байналмилал",
+        address: "Байналмилал",
         call: "",
         lat: null,
         lng: null
